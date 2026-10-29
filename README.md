@@ -1,4 +1,4 @@
-<img src="banner.svg?v=5" alt="madgeeked" width="100%">
+<img src="banner.svg?v=5" alt="chance" width="100%">
 
 &nbsp;
 
@@ -8,7 +8,7 @@ a spotify player for windows. <br />
 needs premium to stream. blame them. <br />
 local library works great. <br />
 
-[download](https://github.com/madlygeeked/chanceify/releases) &nbsp;·&nbsp; [more info](https://madlygeeked.github.io/chanceify/) &nbsp;·&nbsp; [source](https://github.com/madlygeeked/chanceify)
+[download](https://github.com/enterchance/chanceify/releases) &nbsp;·&nbsp; [more info](https://enterchance.github.io/chanceify/) &nbsp;·&nbsp; [source](https://github.com/enterchance/chanceify)
 
 &nbsp;
 
