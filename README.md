@@ -8,8 +8,4 @@ a spotify player for windows. <br />
 needs premium to stream. blame them. <br />
 local library works great. <br />
 
-[download](https://github.com/enterchance/chanceify/releases) &nbsp;·&nbsp; [more info](https://enterchance.github.io/chanceify/) &nbsp;·&nbsp; [source](https://github.com/enterchance/chanceify)
-
-&nbsp;
-
-&nbsp;&nbsp;[honey 🍯](https://buymeacoffee.com/madlygeeked)
+[download](https://github.com/enterchance/chanceify/releases) &nbsp;·&nbsp; [more info](https://enterchance.github.io/chanceify/) &nbsp;·&nbsp; [source](https://github.com/enterchance/chanceify) &nbsp;·&nbsp; [honey 🍯](https://buymeacoffee.com/enterchance)
